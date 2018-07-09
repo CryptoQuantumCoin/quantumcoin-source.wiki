@@ -55,6 +55,8 @@ server=1
 txindex=1
 daemon=1
 addnode=185.205.209.252
+addnode=185.203.119.133
+addnode=35.236.166.181
 addnode=14.102.40.248
 addnode=14.102.40.242
 
